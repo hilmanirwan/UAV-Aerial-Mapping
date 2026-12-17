@@ -7,6 +7,14 @@
 
 I planned flight paths and captured aerial photographs for a land-clearing base map. I checked image quality and coverage during acquisition. The imagery was later processed into a map for spatial planning.
 
+## 📷 Field photos
+
+[![Preparing the UAV and controller before flight](assets/flight-preparation.jpg)](assets/flight-preparation.jpg)
+
+*Preparing the UAV and controller before flight.*
+
+*Original field photographs, cropped or redacted for privacy. Location metadata removed.*
+
 ## Can a high image acceptance rate hide a gap?
 
 > **Simulated example** · All values below are invented for practice. The project description above reflects my field experience.
