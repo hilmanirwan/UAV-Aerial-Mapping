@@ -1,0 +1,24 @@
+REVIEW IMAGE QUALITY AND COVERAGE BY FLIGHT STRIP
+
+Teaching example | All values in example.csv are synthetic.
+This workflow illustrates the calculation and review process. It does not
+reproduce a client procedure or include any original field records.
+
+Inputs
+A flight log, image inventory, target area and image footprints. The example supplies aggregate counts and hypothetical footprint review results. No actual flight path is included.
+
+Procedure
+1. Group images by strip and compare frame IDs with the flight log. Record missing or duplicate IDs separately.
+
+2. Review sharpness, exposure and whether each frame covers the intended ground. Assign one primary rejection reason per unusable image to avoid double counting.
+
+3. Calculate usable = captured - blurred_only - exposure_only. For strip C this is 25 - 1 - 1 = 23. With additional rejection categories, subtract those counts too.
+
+4. Divide usable by captured and multiply by 100. For an empty strip, flag missing data instead of dividing by zero.
+
+5. Inspect usable image footprints against the target area and adjacent strips. Check continuity and overlap against the project requirements. A frame count alone cannot demonstrate coverage.
+
+6. Use the supplied review labels to identify strip B for follow-up. Summarize gaps and rejected frames before handing the image set to the mapping team.
+
+Expected output
+A strip-level quality register and a list of coverage gaps. The register does not measure the positional accuracy of a finished map.

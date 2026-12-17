@@ -1,0 +1,4 @@
+strip,captured,blurred_only,exposure_only,usable,usable_percent,coverage_review
+A,20,2,0,18,90,complete
+B,20,0,1,19,95,gap
+C,25,1,1,23,92,complete
